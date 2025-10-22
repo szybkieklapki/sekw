@@ -1,0 +1,101 @@
+--2025-10-22 10:15:23--  http://ls/
+Translacja ls (ls)... 193.0.102.134
+Łączenie się z ls (ls)|193.0.102.134|:80... połączono.
+Żądanie HTTP wysłano, oczekiwanie na odpowiedź... 504 Gateway Time-out
+Ponawianie próby.
+
+--2025-10-22 10:19:24--  (próba: 2)  http://ls/
+Ponowne użycie połączenia do ls:80.
+Żądanie HTTP wysłano, oczekiwanie na odpowiedź... 504 Gateway Time-out
+Ponawianie próby.
+
+--2025-10-22 10:23:26--  (próba: 3)  http://ls/
+Ponowne użycie połączenia do ls:80.
+Żądanie HTTP wysłano, oczekiwanie na odpowiedź... 504 Gateway Time-out
+Ponawianie próby.
+
+--2025-10-22 10:27:29--  (próba: 4)  http://ls/
+Ponowne użycie połączenia do ls:80.
+Żądanie HTTP wysłano, oczekiwanie na odpowiedź... 504 Gateway Time-out
+Ponawianie próby.
+
+--2025-10-22 10:31:33--  (próba: 5)  http://ls/
+Ponowne użycie połączenia do ls:80.
+Żądanie HTTP wysłano, oczekiwanie na odpowiedź... 504 Gateway Time-out
+Ponawianie próby.
+
+--2025-10-22 10:35:38--  (próba: 6)  http://ls/
+Ponowne użycie połączenia do ls:80.
+Żądanie HTTP wysłano, oczekiwanie na odpowiedź... 504 Gateway Time-out
+Ponawianie próby.
+
+--2025-10-22 10:39:44--  (próba: 7)  http://ls/
+Ponowne użycie połączenia do ls:80.
+Żądanie HTTP wysłano, oczekiwanie na odpowiedź... 504 Gateway Time-out
+Ponawianie próby.
+
+--2025-10-22 10:43:51--  (próba: 8)  http://ls/
+Ponowne użycie połączenia do ls:80.
+Żądanie HTTP wysłano, oczekiwanie na odpowiedź... 504 Gateway Time-out
+Ponawianie próby.
+
+--2025-10-22 10:47:59--  (próba: 9)  http://ls/
+Ponowne użycie połączenia do ls:80.
+Żądanie HTTP wysłano, oczekiwanie na odpowiedź... 504 Gateway Time-out
+Ponawianie próby.
+
+--2025-10-22 10:52:08--  (próba:10)  http://ls/
+Ponowne użycie połączenia do ls:80.
+Żądanie HTTP wysłano, oczekiwanie na odpowiedź... 504 Gateway Time-out
+Ponawianie próby.
+
+--2025-10-22 10:56:18--  (próba:11)  http://ls/
+Ponowne użycie połączenia do ls:80.
+Żądanie HTTP wysłano, oczekiwanie na odpowiedź... 504 Gateway Time-out
+Ponawianie próby.
+
+--2025-10-22 11:00:28--  (próba:12)  http://ls/
+Ponowne użycie połączenia do ls:80.
+Żądanie HTTP wysłano, oczekiwanie na odpowiedź... 504 Gateway Time-out
+Ponawianie próby.
+
+--2025-10-22 11:04:38--  (próba:13)  http://ls/
+Ponowne użycie połączenia do ls:80.
+Żądanie HTTP wysłano, oczekiwanie na odpowiedź... 504 Gateway Time-out
+Ponawianie próby.
+
+--2025-10-22 11:08:48--  (próba:14)  http://ls/
+Ponowne użycie połączenia do ls:80.
+Żądanie HTTP wysłano, oczekiwanie na odpowiedź... 504 Gateway Time-out
+Ponawianie próby.
+
+--2025-10-22 11:12:58--  (próba:15)  http://ls/
+Ponowne użycie połączenia do ls:80.
+Żądanie HTTP wysłano, oczekiwanie na odpowiedź... 504 Gateway Time-out
+Ponawianie próby.
+
+--2025-10-22 11:17:08--  (próba:16)  http://ls/
+Ponowne użycie połączenia do ls:80.
+Żądanie HTTP wysłano, oczekiwanie na odpowiedź... 504 Gateway Time-out
+Ponawianie próby.
+
+--2025-10-22 11:21:18--  (próba:17)  http://ls/
+Ponowne użycie połączenia do ls:80.
+Żądanie HTTP wysłano, oczekiwanie na odpowiedź... 504 Gateway Time-out
+Ponawianie próby.
+
+--2025-10-22 11:25:28--  (próba:18)  http://ls/
+Ponowne użycie połączenia do ls:80.
+Żądanie HTTP wysłano, oczekiwanie na odpowiedź... 504 Gateway Time-out
+Ponawianie próby.
+
+--2025-10-22 11:29:38--  (próba:19)  http://ls/
+Ponowne użycie połączenia do ls:80.
+Żądanie HTTP wysłano, oczekiwanie na odpowiedź... 504 Gateway Time-out
+Ponawianie próby.
+
+--2025-10-22 11:33:48--  (próba:20)  http://ls/
+Ponowne użycie połączenia do ls:80.
+Żądanie HTTP wysłano, oczekiwanie na odpowiedź... 504 Gateway Time-out
+Program nie może sobie poradzić.
+
